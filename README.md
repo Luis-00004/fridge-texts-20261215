@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/Luis-00004/fridge-texts-20261215/rank.svg)](https://make.fun/c/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 [![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/Luis-00004/fridge-texts-20261215/reward.svg)](https://make.fun/c/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
-Bounty: [The Fridge Texts at 3AM](https://make.fun/c/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+Bounty: [The Fridge Texts at 3AM](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
 ## Entry
 
